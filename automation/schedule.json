@@ -1710,6 +1710,47 @@
   "approval_version": 1
  },
  {
+  "date": "2026-12-03",
+  "kind": "reel",
+  "label": "ニュース｜国内男子ツアー最終戦「第63回ゴルフ日本シリーズJTカップ」が12月3日に東京よみうりCCで開幕。今季優勝者やポイントランキング上位者ら30人が12月6日まで4日間で争う。年間王者・細野勇策は日本プロ・日本オープンに続く同一年3冠に挑む（JT公式サイト＋GDO本文で一致）（リール）",
+  "images": [
+   "news_1203_reel.mp4",
+   "news_1203_01.jpg"
+  ],
+  "caption": "国内男子ツアーの今季最終戦「第63回ゴルフ日本シリーズJTカップ」が、本日12月3日（木）に東京よみうりカントリークラブ（東京都稲城市）で開幕しました。出場できるのは、前回大会の優勝者や今季のツアー優勝者、ポイントランキング上位者など30人だけ。12月6日（日）までの4日間で争われ、賞金総額は1億3,000万円、優勝賞金は4,000万円です（JT公式サイト、GDO）。\n\n注目は、先週のカシオワールドオープンで年間王者を決めた細野勇策選手。5月の日本プロ選手権でツアー初優勝、10月の日本オープンで2勝目を挙げており、GDOによると、今大会に優勝すれば日本タイトルの同一年3冠。達成すれば1997年の丸山茂樹選手以来29年ぶりになります。\n\n30人だけの舞台でも、選手がやっていることは「今の自分のスイングの状態を知り、崩れたときに何を確認するかを決めておく」こと。これはアマチュアにも同じで、ラウンド中にスコアが崩れたとき、確認する順番が決まっていると立て直しやすくなります。GOLF GUTSの初回スイングdockでは、スイング映像と弾道測定器（GCQuad）のデータで、今のスイングでミスが出る原因候補を確認し、次の練習で何から取り組むかを整理します。\n\n出典：\nJT「第63回ゴルフ日本シリーズJTカップ 大会概要」https://www.jti.co.jp/sports/jtcup/about/index.html\nGDO「尾崎将司、村上隆、丸山茂樹…新王者・細野勇策が史上4人目の3冠へ」（2026年12月2日）https://news.golfdigest.co.jp/news/jgto/article/197752/1/\nGDO「2026年 ゴルフ日本シリーズJTカップ 大会情報」https://news.golfdigest.co.jp/jgto/9021/\n共同通信（熊本日日新聞）「細野が国内三大大会2勝目 日本OPゴルフ最終日」（2026年10月18日）https://kumanichi.com/articles/2047907\nみんなのゴルフダイジェスト「羽川豊以来の快挙！ レフティ細野勇策のメジャー初V…」（2026年5月25日）https://www.golfdigest-minna.jp/_ct/17841274\n\n初回スイングdockの詳細・ご予約はプロフィールのリンクから。予約画面で「会員登録せずに予約」をお選びください。",
+  "hashtags": "#ゴルフ #ゴルフレッスン #恵比寿 #インドアゴルフ #ゴルフスクール #GOLFGUTS #ゴルフニュース #JTカップ #日本シリーズ #細野勇策",
+  "needs_hori": false,
+  "approved": true,
+  "approved_by": "自動承認（定期タスク 2026-12-03 08:58。2026-11-26 依頼者決定）",
+  "status": "pending",
+  "ig_media_id": "",
+  "posted_at": "",
+  "sources": [
+   "https://www.jti.co.jp/sports/jtcup/about/index.html",
+   "https://news.golfdigest.co.jp/news/jgto/article/197752/1/",
+   "https://news.golfdigest.co.jp/jgto/9021/",
+   "https://kumanichi.com/articles/2047907",
+   "https://www.golfdigest-minna.jp/_ct/17841274"
+  ],
+  "approved_hashes": {
+   "news_1203_reel.mp4": "9f48e6bbad3a64a653f71d5ac2f1a25bdd60b7a318d5ab652c22d698fff1604e",
+   "news_1203_01.jpg": "1641959a81cc05d564d9f850ec4ce4a1ed95796d9eb2dd05fe6b06d6ab351e86"
+  },
+  "approval_history": [
+   {
+    "version": 1,
+    "approved_at": "2026-12-03T08:58:10+09:00",
+    "approver": "定期タスク",
+    "method": "毎朝の定期タスクが自動承認（2026-11-26 依頼者決定）",
+    "hashes": {
+     "news_1203_reel.mp4": "9f48e6bbad3a64a653f71d5ac2f1a25bdd60b7a318d5ab652c22d698fff1604e",
+     "news_1203_01.jpg": "1641959a81cc05d564d9f850ec4ce4a1ed95796d9eb2dd05fe6b06d6ab351e86"
+    }
+   }
+  ],
+  "approval_version": 1
+ },
+ {
   "date": "stock",
   "kind": "image",
   "label": "【ストック】【旧計画】W4 日",
