@@ -1684,9 +1684,9 @@
   "needs_hori": false,
   "approved": true,
   "approved_by": "自動承認（定期タスク 2026-12-02 09:02。2026-11-26 依頼者決定）",
-  "status": "pending",
-  "ig_media_id": "",
-  "posted_at": "",
+  "status": "posted",
+  "ig_media_id": "18645430234013474",
+  "posted_at": "2026-12-02T11:47:41+09:00",
   "sources": [
    "https://www.golfnetwork.co.jp/news/detail/42033",
    "https://www.alba.co.jp/articles/category/tour/others/post/2026jlpga_finalqualify/"
