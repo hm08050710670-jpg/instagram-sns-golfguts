@@ -1722,9 +1722,9 @@
   "needs_hori": false,
   "approved": true,
   "approved_by": "自動承認（定期タスク 2026-12-03 08:58。2026-11-26 依頼者決定）",
-  "status": "pending",
-  "ig_media_id": "",
-  "posted_at": "",
+  "status": "posted",
+  "ig_media_id": "17994450303070097",
+  "posted_at": "2026-12-03T11:44:48+09:00",
   "sources": [
    "https://www.jti.co.jp/sports/jtcup/about/index.html",
    "https://news.golfdigest.co.jp/news/jgto/article/197752/1/",
