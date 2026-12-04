@@ -1751,6 +1751,47 @@
   "approval_version": 1
  },
  {
+  "date": "2026-12-04",
+  "kind": "reel",
+  "label": "ニュース｜ゴルフ日本シリーズJTカップ初日、前週優勝の河本力と池村寛世が65で通算5アンダーの首位。1打差3位に岩田寛・砂川公佑・大堀裕次郎。年間王者・細野勇策は68で昨年覇者の小木曽喬と並ぶ3打差11位（東京よみうりCC・30人。GDO本文＋デイリースポーツ本文で一致）（リール）",
+  "images": [
+   "news_1204_reel.mp4",
+   "news_1204_01.jpg"
+  ],
+  "caption": "国内男子ツアーの今季最終戦「第63回ゴルフ日本シリーズJTカップ」が昨日12月3日（木）、東京よみうりカントリークラブ（7,002ヤード・パー70）で開幕しました。初日は、前週のカシオワールドオープンで優勝した河本力選手と池村寛世選手が「65」で並び、通算5アンダーで首位に立ちました。GDOによると2人とも6バーディ・1ボギー。池村選手は昨年の同大会が30位だったところからの首位発進です。1打差の3位には岩田寛選手、砂川公佑選手、大堀裕次郎選手。3アンダーの6位には今平周吾選手、池田勇太選手ら5人が続きます（GDO、デイリースポーツ）。\n\n先週、初の年間王者を決めた細野勇策選手は「68」の2アンダーで、昨年覇者の小木曽喬選手と並ぶ3打差の11位。日本プロ、日本オープンに続く同一年の日本タイトル3冠は、GDOによると達成すればツアー史上4人目で、丸山茂樹選手以来29年ぶりになります。出場30人は予選落ちなしで、12月6日（日）まで争います。\n\nみんなのゴルフダイジェストによると、河本選手は今週からドライバーのロフトを約9.5度から約10.5度に変えているそうです。プロが道具の数字を変える前提には「今の自分の弾道がどうなっているか」の把握があります。アマチュアも同じで、スライスや飛距離不足をクラブで解決しようとする前に、まず自分のスイングで何が起きているかを確認することから始めるのがおすすめです。GOLF GUTSの初回スイングdockでは、スイング映像と弾道測定器（GCQuad）のデータで今の状態を整理し、次の練習で何から取り組むかを決めます。\n\n出典：\nGDO「河本力と池村寛世が首位スタート “3冠”かかる細野勇策は3打差11位」（2026年12月3日）https://news.golfdigest.co.jp/news/results/jgto/article/197764/1/\nデイリースポーツ「河本、池村が６５で首位発進」（2026年12月3日）https://www.daily.co.jp/golf/2026/12/03/0021100087.shtml\nGDO「前年“最下位”から首位発進 池村寛世が…」（2026年12月3日）https://news.golfdigest.co.jp/news/jgto/article/197771/1/\nみんなのゴルフダイジェスト「河本力が「65」で首位タイ！…」（2026年12月3日）https://www.golfdigest-minna.jp/_ct/17879988\nゴルフネットワーク「2026 ゴルフ日本シリーズJTカップ」大会ページ https://www.golfnetwork.co.jp/jgto/tournament/golf_nippon_series_2026\n\n初回スイングdockの詳細・ご予約はプロフィールのリンクから。予約画面で「会員登録せずに予約」をお選びください。",
+  "hashtags": "#ゴルフ #ゴルフレッスン #恵比寿 #インドアゴルフ #ゴルフスクール #GOLFGUTS #ゴルフニュース #JTカップ #日本シリーズ #河本力",
+  "needs_hori": false,
+  "approved": true,
+  "approved_by": "自動承認（定期タスク 2026-12-04 09:07。2026-11-26 依頼者決定）",
+  "status": "pending",
+  "ig_media_id": "",
+  "posted_at": "",
+  "sources": [
+   "https://news.golfdigest.co.jp/news/results/jgto/article/197764/1/",
+   "https://www.daily.co.jp/golf/2026/12/03/0021100087.shtml",
+   "https://news.golfdigest.co.jp/news/jgto/article/197771/1/",
+   "https://www.golfdigest-minna.jp/_ct/17879988",
+   "https://www.golfnetwork.co.jp/jgto/tournament/golf_nippon_series_2026"
+  ],
+  "approved_hashes": {
+   "news_1204_reel.mp4": "6e77d4de5722cebb40de9963189537b46a13e35c64730f4dcaa49472f41b452e",
+   "news_1204_01.jpg": "6091a6055b6b23f85651dc8af488fb3cefb256978c8dc3ea8e5deff763c10d63"
+  },
+  "approval_history": [
+   {
+    "version": 1,
+    "approved_at": "2026-12-04T09:07:16+09:00",
+    "approver": "定期タスク",
+    "method": "毎朝の定期タスクが自動承認（2026-11-26 依頼者決定）",
+    "hashes": {
+     "news_1204_reel.mp4": "6e77d4de5722cebb40de9963189537b46a13e35c64730f4dcaa49472f41b452e",
+     "news_1204_01.jpg": "6091a6055b6b23f85651dc8af488fb3cefb256978c8dc3ea8e5deff763c10d63"
+    }
+   }
+  ],
+  "approval_version": 1
+ },
+ {
   "date": "stock",
   "kind": "image",
   "label": "【ストック】【旧計画】W4 日",
