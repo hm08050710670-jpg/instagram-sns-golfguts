@@ -1763,9 +1763,9 @@
   "needs_hori": false,
   "approved": true,
   "approved_by": "自動承認（定期タスク 2026-12-04 09:07。2026-11-26 依頼者決定）",
-  "status": "pending",
-  "ig_media_id": "",
-  "posted_at": "",
+  "status": "posted",
+  "ig_media_id": "18149485711719351",
+  "posted_at": "2026-12-04T11:47:08+09:00",
   "sources": [
    "https://news.golfdigest.co.jp/news/results/jgto/article/197764/1/",
    "https://www.daily.co.jp/golf/2026/12/03/0021100087.shtml",
