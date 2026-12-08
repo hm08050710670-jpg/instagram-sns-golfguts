@@ -1920,9 +1920,9 @@
   "needs_hori": false,
   "approved": true,
   "approved_by": "自動承認（定期タスク 2026-12-08 08:56。2026-11-26 依頼者決定）",
-  "status": "pending",
-  "ig_media_id": "",
-  "posted_at": "",
+  "status": "posted",
+  "ig_media_id": "18154580878550087",
+  "posted_at": "2026-12-08T11:48:23+09:00",
   "sources": [
    "https://news.golfdigest.co.jp/news/results/pga/article/197849/1/",
    "https://egolf.jp/tournews/264147/",
