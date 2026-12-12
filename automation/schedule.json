@@ -2076,9 +2076,9 @@
   "needs_hori": false,
   "approved": true,
   "approved_by": "自動承認（定期タスク 2026-12-12 08:55。2026-11-26 依頼者決定）",
-  "status": "pending",
-  "ig_media_id": "",
-  "posted_at": "",
+  "status": "posted",
+  "ig_media_id": "18132036106970907",
+  "posted_at": "2026-12-12T11:47:28+09:00",
   "sources": [
    "https://news.golfdigest.co.jp/news/results/jlpga/article/197949/1/",
    "https://egolf.jp/tournews/264623/",
