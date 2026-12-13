@@ -2142,6 +2142,45 @@
   "approval_version": 1
  },
  {
+  "date": "2026-12-14",
+  "kind": "reel",
+  "label": "ニュース｜PGAツアー Qスクール最終予選会が終了（12月13日・米フロリダ州TPCソーグラス）。優勝はリコ・ホイの通算14アンダー、2位アドリアン・デュモン・ド・シャサール13アンダー、3位Tにワトキンス・ポンダー・シッグの11アンダーまでの5人が2027年PGAツアー出場権。日本勢は金谷拓実が68で通算7アンダーの21位T（コーンフェリーツアー出場資格）、石川遼が67で通算4アンダーの42位T、香妻陣一朗48位T、細野勇策59位T、平田憲聖78位T、杉浦悠太139位T（GDO本文＋Golfweek本文＋ALBAリーダーボードで一致）（リール）",
+  "images": [
+   "news_1214_reel.mp4",
+   "news_1214_01.jpg"
+  ],
+  "caption": "米国男子「PGAツアー Qスクール ファイナルステージ（最終予選会）」は12月13日、米フロリダ州のTPCソーグラス（ダイズバレーコース、ソーグラスCC）で4日間72ホールを終えました。優勝はリコ・ホイ選手（フィリピン）の通算14アンダー。2位はアドリアン・デュモン・ド・シャサール選手の13アンダー、3位Tにマシュー・ワトキンス選手、トーマス・ポンダー選手、グレイソン・シッグ選手の11アンダーが並び、この5人が2027年のPGAツアー出場権を獲得しました（GDO、Golfweek、ALBA）。\n\n日本勢6人はPGAツアーの出場権には届きませんでした。金谷拓実選手は最終日68で回り、通算7アンダーの21位T。GDOによると、6位から40位タイまでに与えられる下部のコーンフェリーツアーの出場資格を獲得しています。石川遼選手は59位から最終日67と伸ばし、通算4アンダーの42位T（GDOによると、コーンフェリーツアーの出場資格を2年連続で獲得）。香妻陣一朗選手は通算3アンダーの48位T、細野勇策選手は2アンダーの59位T、平田憲聖選手はイーブンパーの78位T、杉浦悠太選手は10オーバーの139位Tでした。\n\n最終日に金谷選手が17位から21位、石川選手が59位から42位と、スコアを伸ばしても順位が動くのが最終予選会です。一打の差が来季の居場所を分けました。一般のゴルファーがスコアを縮めるときも、まず今のスイングで何が起きているかを知り、取り組む順番を決めることが近道です。GOLF GUTSの初回スイングdockでは、スイング映像と弾道測定器（GCQuad）のデータで現状を整理し、次の練習で何から取り組むかを一緒に整理します。\n\n出典：\nGDO「石川遼と金谷拓実が米下部コーンフェリーツアー出場権獲得／米最終予選会」（2026年12月14日）https://news.golfdigest.co.jp/news/results/pga/article/198002/1/\nGolfweek／Yahoo Sports「PGA Tour Q-School final stage leaderboard: Rico Hoey wins, 1 of 5 to earn 2027 tour card」（2026年12月13日）https://sports.yahoo.com/golf/articles/pga-tour-q-school-final-195229934.html\nALBA Net「PGA Qスクール（最終予選会）リーダーボード」https://www.alba.co.jp/tour/category/others/tournament/98798/leaderboard/\n\n初回スイングdockの詳細・ご予約はプロフィールのリンクから。予約画面で「会員登録せずに予約」をお選びください。",
+  "hashtags": "#ゴルフ #ゴルフレッスン #恵比寿 #インドアゴルフ #ゴルフスクール #GOLFGUTS #ゴルフニュース #PGAツアー #Qスクール #石川遼",
+  "needs_hori": false,
+  "approved": true,
+  "approved_by": "自動承認（定期タスク 2026-12-14 08:58。2026-11-26 依頼者決定）",
+  "status": "pending",
+  "ig_media_id": "",
+  "posted_at": "",
+  "sources": [
+   "https://news.golfdigest.co.jp/news/results/pga/article/198002/1/",
+   "https://sports.yahoo.com/golf/articles/pga-tour-q-school-final-195229934.html",
+   "https://www.alba.co.jp/tour/category/others/tournament/98798/leaderboard/"
+  ],
+  "approved_hashes": {
+   "news_1214_reel.mp4": "b271b91c838ac7eb8421aafda634bafea624f965d3c82a9524083c6a928476c9",
+   "news_1214_01.jpg": "8b735a63a761cdc91ad392794d7033ff9ad75113e25d2ce64a872b1808c062e3"
+  },
+  "approval_history": [
+   {
+    "version": 1,
+    "approved_at": "2026-12-14T08:58:12+09:00",
+    "approver": "定期タスク",
+    "method": "毎朝の定期タスクが自動承認（2026-11-26 依頼者決定）",
+    "hashes": {
+     "news_1214_reel.mp4": "b271b91c838ac7eb8421aafda634bafea624f965d3c82a9524083c6a928476c9",
+     "news_1214_01.jpg": "8b735a63a761cdc91ad392794d7033ff9ad75113e25d2ce64a872b1808c062e3"
+    }
+   }
+  ],
+  "approval_version": 1
+ },
+ {
   "date": "stock",
   "kind": "image",
   "label": "【ストック】【旧計画】W4 日",
