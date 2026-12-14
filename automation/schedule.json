@@ -2181,6 +2181,45 @@
   "approval_version": 1
  },
  {
+  "date": "2026-12-15",
+  "kind": "reel",
+  "label": "ニュース｜国内3ツアー対抗戦「Hitachi 3Tours Championship」（12月13日・千葉県 平川カントリークラブ）でシニアのPGAチームが19ptで8年ぶり4度目の優勝、賞金5,000万円。JLPGAは18ptで1pt差の2位（4連覇ならず）、JGTOは17ptの3位。午前ベストボールはJGTO・PGAが7pt、JLPGA 4pt。午後オルタネートはJLPGA 14pt、PGA 12pt、JGTO 10pt。最終9番で宮本勝昌（片山晋呉とペア）がバーディを決めて逆転、MVPは宮本勝昌（GDO本文＋みんなのゴルフダイジェスト本文＋ALBA特設ページで一致）（リール）",
+  "images": [
+   "news_1215_reel.mp4",
+   "news_1215_01.jpg"
+  ],
+  "caption": "国内の男子（JGTO）・女子（JLPGA）・シニア（PGA）の3ツアー対抗戦「Hitachi 3Tours Championship」が12月13日、千葉県の平川カントリークラブで行われ、シニアのPGAチームが19ptで優勝しました。8年ぶり4度目の優勝で、賞金は5,000万円。2位は18ptのJLPGA（4連覇はならず）、3位は17ptのJGTOと、1pt差ずつの決着でした（GDO、みんなのゴルフダイジェスト、ALBA）。\n\n各ツアー6人が2人一組になり、午前は9ホールのベストボール（2人のうち良い方のスコアを採用）、午後は9ホールのオルタネート（1つのボールを交互に打つ方式）で争う形式。午前はJGTOとPGAが7pt、JLPGAが4ptでしたが、午後はJLPGAが14ptと最も多く稼ぎ、PGAが12pt、JGTOが10pt。勝敗は最終組まで分からず、最終9番で宮本勝昌選手（片山晋呉選手とペア）がバーディを決めて逆転しました。MVPは宮本勝昌選手です。\n\n1つのボールを2人で交互に打つオルタネートは、相手が打ちやすい場所に運ぶ正確さが求められる方式です。最後の一打で結果が変わるのはアマチュアのラウンドも同じ。大事な場面でいつも通りに振るには、まず今の自分のスイングで何が起きているかを知ることが出発点です。GOLF GUTSの初回スイングdockでは、スイング映像と弾道測定器（GCQuad）のデータで現状を整理し、次の練習で何から取り組むかを一緒に整理します。\n\n出典：\nGDO「PGAが8年ぶりに“最強ツアー”奪還 劇的決着でJLPGAの4連覇を阻止」（2026年12月13日）https://news.golfdigest.co.jp/news/results/jgto/article/197988/1/\nみんなのゴルフダイジェスト「日立3ツアーズはシニアが8年ぶり優勝！ 最終ホールで宮本勝昌が劇的バーディを沈め1pt差制覇」（2026年12月14日）https://www.golfdigest-minna.jp/_ct/17882155\nALBA Net「【日立3ツアーズ選手権2026】速報リーダーボード・組み合わせ・出場選手」https://www.alba.co.jp/articles/category/tour/others/post/2026hitachi_3tours/\n\n初回スイングdockの詳細・ご予約はプロフィールのリンクから。予約画面で「会員登録せずに予約」をお選びください。",
+  "hashtags": "#ゴルフ #ゴルフレッスン #恵比寿 #インドアゴルフ #ゴルフスクール #GOLFGUTS #ゴルフニュース #日立3ツアーズ #宮本勝昌 #シニアツアー",
+  "needs_hori": false,
+  "approved": true,
+  "approved_by": "自動承認（定期タスク 2026-12-15 08:56。2026-11-26 依頼者決定）",
+  "status": "pending",
+  "ig_media_id": "",
+  "posted_at": "",
+  "sources": [
+   "https://news.golfdigest.co.jp/news/results/jgto/article/197988/1/",
+   "https://www.golfdigest-minna.jp/_ct/17882155",
+   "https://www.alba.co.jp/articles/category/tour/others/post/2026hitachi_3tours/"
+  ],
+  "approved_hashes": {
+   "news_1215_reel.mp4": "c86fd586ddf75cafd973b6ae5f556248f7ac2f7c6241c3a9bcde0fed911afc3b",
+   "news_1215_01.jpg": "640c35ac8dc0571c9bf94fb30ca9001df4033dfe1c5a0bd14247d68084fec1b0"
+  },
+  "approval_history": [
+   {
+    "version": 1,
+    "approved_at": "2026-12-15T08:56:09+09:00",
+    "approver": "定期タスク",
+    "method": "毎朝の定期タスクが自動承認（2026-11-26 依頼者決定）",
+    "hashes": {
+     "news_1215_reel.mp4": "c86fd586ddf75cafd973b6ae5f556248f7ac2f7c6241c3a9bcde0fed911afc3b",
+     "news_1215_01.jpg": "640c35ac8dc0571c9bf94fb30ca9001df4033dfe1c5a0bd14247d68084fec1b0"
+    }
+   }
+  ],
+  "approval_version": 1
+ },
+ {
   "date": "stock",
   "kind": "image",
   "label": "【ストック】【旧計画】W4 日",

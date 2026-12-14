@@ -2126,5 +2126,32 @@
   "label": "ゴルフニュース",
   "page": 2,
   "total": 2
+ },
+ {
+  "title": "3ツアーズ\nシニアが\n8年ぶりV\n1pt差の決着",
+  "sub": "最終9番、宮本勝昌が逆転バーディ。\n女子は1pt差で4連覇ならず。",
+  "source": "GDO／ALBA ほか 2026.12.13",
+  "cta": "続きは→",
+  "type": "newscard",
+  "file": "news_1215_01.png",
+  "label": "ゴルフニュース",
+  "page": 1,
+  "total": 2,
+  "eyebrow": "2026.12.15"
+ },
+ {
+  "head": "最終ホールで逆転\nPGAが19pt",
+  "sub": "千葉・平川CCで男子・女子・シニアの対抗戦。\n午後は1球を交互に打つ方式",
+  "bullets": [
+   "PGA 19pt 賞金5000万円",
+   "JLPGA 18・JGTO 17pt",
+   "MVPは宮本勝昌"
+  ],
+  "cta": "一打で決まる勝負",
+  "type": "list",
+  "file": "news_1215.png",
+  "label": "ゴルフニュース",
+  "page": 2,
+  "total": 2
  }
 ]
