@@ -2425,6 +2425,48 @@
   "approval_version": 1
  },
  {
+  "date": "2026-12-21",
+  "kind": "reel",
+  "label": "ニュース｜デュバル親子がPNC選手権優勝（リール）",
+  "images": [
+   "news_1221_reel.mp4",
+   "news_1221_01.jpg"
+  ],
+  "caption": "元世界ランク1位のデビッド・デュバルが、大学生の息子ブレイディと組んでPNC選手権（米フロリダ州オーランド）を制しました。\n\nPNC選手権は、メジャーまたはプレーヤーズ選手権の優勝者が家族とペアを組む36ホールのスクランブル戦（2人が打って良い方のボールを選び、そこから次を打つ形式）。12月19〜20日、デュバル親子は初日58（14アンダー）、最終日59の通算27アンダー117で、ヘンリク・ステンソン親子（通算24アンダー）に3打差をつけました。\n\n父デビッドは1999年に世界ランク1位、2001年の全英オープン覇者。PNC選手権は2016年以来2度目の優勝です。常連のタイガー・ウッズ親子は今年は出場していません。\n\n年末年始に家族や仲間とラウンドする方も多い時期。良い球を選べるスクランブルでも、自分の持ち球や外れ方を知っていると判断がしやすくなります。まずは、今のスイングで何が起きているかを確認するところから。\n\n初回スイングdockの詳細・ご予約はプロフィールのリンクから。予約画面で「会員登録せずに予約」をお選びください。\n\n出典：AP通信（ClickOrlando掲載）2026年12月20日 https://www.clickorlando.com/sports/2026/12/20/duval-and-son-power-their-way-to-3-shot-victory-in-pnc-championship/ ／ Yahoo Sports 2026年12月20日 https://sports.yahoo.com/golf/articles/2026-pnc-championship-results-team-230221424.html ／ Golf Channel 2026年12月19日 https://www.golfchannel.com/pga-tour-champions/news/david-duval-and-big-hitting-son-brady-shoot-58-to-lead-pnc-championship ／ GolfMagic 2026年12月20日 https://www.golfmagic.com/tour/pga-tour/pnc-championship-final-scores-and-prize-money-team-duval-complete-three-shot-win ／ The Open（2001年大会）https://www.theopen.com/previous-opens/130th-open-royal-lytham-st-annes-2001 ／ Golf Monthly https://www.golfmonthly.com/features/the-game/david-duval-remembering-great-64566",
+  "hashtags": "#ゴルフ #ゴルフレッスン #恵比寿 #インドアゴルフ #ゴルフスクール #GOLFGUTS #ゴルフニュース #PNC選手権 #親子ゴルフ #スクランブル",
+  "needs_hori": false,
+  "approved": true,
+  "approved_by": "自動承認（定期タスク 2026-12-21 08:56。2026-11-26 依頼者決定）",
+  "status": "pending",
+  "ig_media_id": "",
+  "posted_at": "",
+  "sources": [
+   "https://www.clickorlando.com/sports/2026/12/20/duval-and-son-power-their-way-to-3-shot-victory-in-pnc-championship/",
+   "https://sports.yahoo.com/golf/articles/2026-pnc-championship-results-team-230221424.html",
+   "https://www.golfchannel.com/pga-tour-champions/news/david-duval-and-big-hitting-son-brady-shoot-58-to-lead-pnc-championship",
+   "https://www.golfmagic.com/tour/pga-tour/pnc-championship-final-scores-and-prize-money-team-duval-complete-three-shot-win",
+   "https://www.theopen.com/previous-opens/130th-open-royal-lytham-st-annes-2001",
+   "https://www.golfmonthly.com/features/the-game/david-duval-remembering-great-64566"
+  ],
+  "approved_hashes": {
+   "news_1221_reel.mp4": "9b887ce6eb06592a3d8156ada8995498c482a5d5cc5bceac73851574fdd9bfd8",
+   "news_1221_01.jpg": "c6cad747986cea6ef51f3e4b4a98875000b2e073d5fe12e06498eb4cd82a5946"
+  },
+  "approval_history": [
+   {
+    "version": 1,
+    "approved_at": "2026-12-21T08:56:15+09:00",
+    "approver": "定期タスク",
+    "method": "毎朝の定期タスクが自動承認（2026-11-26 依頼者決定）",
+    "hashes": {
+     "news_1221_reel.mp4": "9b887ce6eb06592a3d8156ada8995498c482a5d5cc5bceac73851574fdd9bfd8",
+     "news_1221_01.jpg": "c6cad747986cea6ef51f3e4b4a98875000b2e073d5fe12e06498eb4cd82a5946"
+    }
+   }
+  ],
+  "approval_version": 1
+ },
+ {
   "date": "stock",
   "kind": "image",
   "label": "【ストック】【旧計画】W4 日",
