@@ -2467,6 +2467,46 @@
   "approval_version": 1
  },
  {
+  "date": "2026-12-22",
+  "kind": "reel",
+  "label": "ニュース｜PGAツアー2027年秋は6試合、日本開催は継続（リール）",
+  "images": [
+   "news_1222_reel.mp4",
+   "news_1222_01.jpg"
+  ],
+  "caption": "PGAツアーが、2027年のフェデックスカップ・フォール（プレーオフ後の秋シーズン）の日程を発表しました（現地12月21日）。\n\n試合数は6で、2026年の8試合から2試合減。外れたのはメキシコ・オープンとオースティン選手権です。日本で開催されるベイカレント・クラシックは2027年も継続し、10月21〜24日の開催。会場は横浜カントリークラブ（PGAツアー公式サイトの日程表より）。\n\n秋の6試合は9月30日開幕のビルトモア選手権（米ノースカロライナ州）から11月21日まで。2028年からツアーは2層制になり、秋の最終戦終了時の上位95人が「チャンピオンシップ・シリーズ」、96〜175位が「チャレンジャー・シリーズ」の資格を得る仕組みです。\n\n日程表の縮小は、1試合ごとの重みが増すということでもあります。私たちの練習も同じで、数をこなすより「今のスイングで何が起きているか」を確認してから取り組む方が、1回の練習の重みが変わります。\n\n初回スイングdockの詳細・ご予約はプロフィールのリンクから。予約画面で「会員登録せずに予約」をお選びください。\n\n出典：PGAツアー公式 2026年12月21日 https://www.pgatour.com/article/news/latest/2026/12/21/2027-fedexcup-fall-schedule-revealed ／ Golf Channel 2026年12月21日 https://www.golfchannel.com/pga-tour/news/pga-tour-announces-condensed-2027-fall-schedule ／ AP通信（ClickOnDetroit掲載）2026年12月21日 https://www.clickondetroit.com/sports/2026/12/21/pga-tour-will-have-six-tournaments-for-its-2027-fall-schedule/ ／ Golf Digest 2026年12月21日 https://www.golfdigest.com/story/pga-tour-fall-schedule-2027",
+  "hashtags": "#ゴルフ #ゴルフレッスン #恵比寿 #インドアゴルフ #ゴルフスクール #GOLFGUTS #ゴルフニュース #PGAツアー #ベイカレントクラシック #フェデックスカップ",
+  "needs_hori": false,
+  "approved": true,
+  "approved_by": "自動承認（定期タスク 2026-12-22 08:57。2026-11-26 依頼者決定）",
+  "status": "pending",
+  "ig_media_id": "",
+  "posted_at": "",
+  "sources": [
+   "https://www.pgatour.com/article/news/latest/2026/12/21/2027-fedexcup-fall-schedule-revealed",
+   "https://www.golfchannel.com/pga-tour/news/pga-tour-announces-condensed-2027-fall-schedule",
+   "https://www.clickondetroit.com/sports/2026/12/21/pga-tour-will-have-six-tournaments-for-its-2027-fall-schedule/",
+   "https://www.golfdigest.com/story/pga-tour-fall-schedule-2027"
+  ],
+  "approved_hashes": {
+   "news_1222_reel.mp4": "40eee862214787440e867f85c5367cebcfcf7f3ead0c077a1eaf46e99cb7c600",
+   "news_1222_01.jpg": "82dfca0c100046aab29b9eb279175a3017a2f594b5536032e8a30ae2308dfc8a"
+  },
+  "approval_history": [
+   {
+    "version": 1,
+    "approved_at": "2026-12-22T08:57:28+09:00",
+    "approver": "定期タスク",
+    "method": "毎朝の定期タスクが自動承認（2026-11-26 依頼者決定）",
+    "hashes": {
+     "news_1222_reel.mp4": "40eee862214787440e867f85c5367cebcfcf7f3ead0c077a1eaf46e99cb7c600",
+     "news_1222_01.jpg": "82dfca0c100046aab29b9eb279175a3017a2f594b5536032e8a30ae2308dfc8a"
+    }
+   }
+  ],
+  "approval_version": 1
+ },
+ {
   "date": "stock",
   "kind": "image",
   "label": "【ストック】【旧計画】W4 日",
