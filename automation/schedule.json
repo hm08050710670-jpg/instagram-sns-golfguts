@@ -2586,6 +2586,46 @@
   "approval_version": 1
  },
  {
+  "date": "2026-12-25",
+  "kind": "reel",
+  "label": "ニュース｜タイガー・ウッズが2027年のPGAツアー出場に向け「通算賞金ランキング上位25位」の生涯1回限りの資格を行使（PGAツアーが現地12月23日に発表した2027年出場優先順位で判明）。通算82勝・通算賞金2位。2028年からの2層制で上位「チャンピオンシップ・シリーズ」にこの資格で入るには2027年に15試合以上出場が条件。年間15試合以上は18試合に出た2017-18シーズンが最後。今月のヒーローワールドチャレンジは19位（最下位）。12月30日に51歳。マスターズ・全米プロ・全英の資格あり、全米オープンとプレーヤーズは現時点でなし（GDO本文＋PGAツアー公式＋Golfweek本文＋GolfMagic本文で一致）（リール）",
+  "images": [
+   "news_1225_reel.mp4",
+   "news_1225_01.jpg"
+  ],
+  "caption": "タイガー・ウッズが、2027年のPGAツアー出場に向けて「通算賞金ランキング上位25位」の資格を行使することが分かりました。PGAツアーが現地12月23日に発表した2027年の出場優先順位で明らかになったもので、この資格は選手生活で1回しか使えません。\n\nウッズは通算82勝、通算賞金ランキングはスコッティ・シェフラーに次ぐ2位。生涯会員の資格は持っていますが、1シーズン以上ツアーから離れていたため、その枠での出場資格は失っています。\n\n背景にあるのは、2028年から始まる「チャンピオンシップ・シリーズ」と「チャレンジャー・シリーズ」の2層制です。通算賞金上位の資格で2028年の上位シリーズに入るには、2027年に15試合以上に出場することが条件になります。ウッズが年間15試合以上に出場したのは、18試合に出た2017-18シーズンが最後です。\n\n今月のヒーローワールドチャレンジで2024年全英オープン以来の実戦復帰を果たしましたが、結果は19位（最下位）。12月30日には51歳になります。2027年は現時点でマスターズ、全米プロ、全英オープンの出場資格があり、全米オープンとザ・プレーヤーズ選手権の資格はありません。シグニチャーイベントには通算80勝以上の選手への特例で出場できます。\n\n長いブランクからの復帰途上で、まず来季の出場計画を組み立てたウッズ。私たちアマチュアも、来シーズンに向けて「今の自分のスイングで何が起きているか」を一度確認しておくと、冬の練習の方向が決めやすくなります。GOLF GUTSの初回スイングdockでは、スイング映像と弾道測定器（GCQuad）のデータで今の状態を確認し、次の練習で取り組むことを一緒に整理します。\n\n初回スイングdockの詳細・ご予約はプロフィールのリンクから。予約画面で「会員登録せずに予約」をお選びください。\n\n出典：\nGDO「ウッズが2027年のPGAツアー15試合出場へ 生涯一度きりのシード権行使」（2026年12月24日）https://news.golfdigest.co.jp/news/pga/article/198207/1/\nPGA TOUR「Tiger Woods to use career money exemption in 2027」（2026年12月23日）https://www.pgatour.com/article/news/latest/2026/12/23/tiger-woods-to-use-career-money-list-exemption-in-2027\nGolfweek（Yahoo Sports配信）「Tiger Woods to use career-money list exemption in 2027 with eye to '28 Championship Series」（2026年12月23日）https://sports.yahoo.com/golf/articles/tiger-woods-career-money-list-192938713.html\nGolfMagic「Tiger Woods activates career money list exemption for 2027 PGA Tour season」（2026年12月23日）https://www.golfmagic.com/tour/pga-tour/tiger-woods-activates-career-money-list-exemption-2027-pga-tour-season",
+  "hashtags": "#ゴルフ #ゴルフレッスン #恵比寿 #インドアゴルフ #ゴルフスクール #GOLFGUTS #ゴルフニュース #タイガーウッズ #PGAツアー #TigerWoods",
+  "needs_hori": false,
+  "approved": true,
+  "approved_by": "自動承認（定期タスク 2026-12-25 08:57。2026-11-26 依頼者決定）",
+  "status": "pending",
+  "ig_media_id": "",
+  "posted_at": "",
+  "sources": [
+   "https://news.golfdigest.co.jp/news/pga/article/198207/1/",
+   "https://www.pgatour.com/article/news/latest/2026/12/23/tiger-woods-to-use-career-money-list-exemption-in-2027",
+   "https://sports.yahoo.com/golf/articles/tiger-woods-career-money-list-192938713.html",
+   "https://www.golfmagic.com/tour/pga-tour/tiger-woods-activates-career-money-list-exemption-2027-pga-tour-season"
+  ],
+  "approved_hashes": {
+   "news_1225_reel.mp4": "9e2212db50c3320f01b38e01f8ca34ea44726f0197f7799a12652bede7a7c7bc",
+   "news_1225_01.jpg": "095a229d08f8dfdf92c51c7a1a892895a9c567797db285eee03514965f4dcf77"
+  },
+  "approval_history": [
+   {
+    "version": 1,
+    "approved_at": "2026-12-25T08:57:05+09:00",
+    "approver": "定期タスク",
+    "method": "毎朝の定期タスクが自動承認（2026-11-26 依頼者決定）",
+    "hashes": {
+     "news_1225_reel.mp4": "9e2212db50c3320f01b38e01f8ca34ea44726f0197f7799a12652bede7a7c7bc",
+     "news_1225_01.jpg": "095a229d08f8dfdf92c51c7a1a892895a9c567797db285eee03514965f4dcf77"
+    }
+   }
+  ],
+  "approval_version": 1
+ },
+ {
   "date": "stock",
   "kind": "image",
   "label": "【ストック】【旧計画】W4 日",
