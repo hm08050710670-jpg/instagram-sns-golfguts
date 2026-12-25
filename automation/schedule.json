@@ -2598,9 +2598,9 @@
   "needs_hori": false,
   "approved": true,
   "approved_by": "自動承認（定期タスク 2026-12-25 08:57。2026-11-26 依頼者決定）",
-  "status": "pending",
-  "ig_media_id": "",
-  "posted_at": "",
+  "status": "posted",
+  "ig_media_id": "18140754922777018",
+  "posted_at": "2026-12-25T11:47:56+09:00",
   "sources": [
    "https://news.golfdigest.co.jp/news/pga/article/198207/1/",
    "https://www.pgatour.com/article/news/latest/2026/12/23/tiger-woods-to-use-career-money-list-exemption-in-2027",
