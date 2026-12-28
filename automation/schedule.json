@@ -2706,6 +2706,47 @@
   "approval_version": 1
  },
  {
+  "date": "2026-12-28",
+  "kind": "reel",
+  "label": "ニュース｜室内シミュレーターゴルフリーグ「TGL」の第3シーズンが現地12月27日、米フロリダ州パームビーチガーデンズのSoFiセンターで開幕。今季は新チーム「モーターシティGC（デトロイト）」が加わり7チーム制。第1試合は新チームのモーターシティ（ブルックス・ケプカ、21歳のジャクソン・コイブンら）がロリー・マキロイのボストン・コモン・ゴルフに9-3で快勝。第2試合はタイガー・ウッズのジュピター・リンクスGCが前回王者ロサンゼルスGCに5-7で敗戦。トリプルス終了時は4-4、ウッズが9番で約1.5mのパットを沈めて同点にしたが、シングルスで突き放された（Golf Digest本文＋Field Level Media本文＋Detroit News／Palm Beach Post（Yahoo配信）本文で一致。7チーム制はSporting News（Yahoo配信）＋Detroit Newsで一致。前回王者はGolf Digest＋Wikipedia 2026シーズン結果で一致。ウッズのシングルス敗戦ホールは10番／11番で媒体が食い違うため書かない。ウッズのシーズン2出場有無・復帰までの期間も媒体で食い違うため書かない）（リール）",
+  "images": [
+   "news_1228_reel.mp4",
+   "news_1228_01.jpg"
+  ],
+  "caption": "タイガー・ウッズとロリー・マキロイが共同で立ち上げた室内シミュレーターゴルフリーグ「TGL」の第3シーズンが、現地12月27日に米フロリダ州パームビーチガーデンズのSoFiセンターで開幕しました。今季は新チーム「モーターシティGC（デトロイト）」が加わり、7チームで争います。\n\n第1試合は、そのモーターシティがマキロイ選手のボストン・コモン・ゴルフに9-3で快勝。ブルックス・ケプカ選手、シウ・キム選手とともに出場した21歳のジャクソン・コイブン選手が、TGL初出場で3番・4番のバーディパット、6番のイーグルパットを次々に沈めて流れをつくりました。\n\n第2試合は、ウッズ選手のジュピター・リンクスGCが前回王者ロサンゼルスGCと対戦。チーム戦（トリプルス）ではウッズ選手が9番で約1.5m（5フィート）のパットを決めて4-4の同点としましたが、1対1のシングルスで突き放され5-7で敗れました。\n\nシミュレーターの中でも、トッププロ同士の差として出るのはショットとパットの精度でした。室内で弾道を数値で見ると、自分のスイングで何が起きているかが整理しやすくなります。\n\nGOLF GUTSの初回スイングdockでは、スイング映像と弾道測定器（GCQuad）のデータで現状を確認し、次の練習で取り組むことを一緒に整理します。\n\n初回スイングdockの詳細・ご予約はプロフィールのリンクから。予約画面で「会員登録せずに予約」をお選びください。\n\n出典：\nGolf Digest「Tiger Woods returns, Jackson Koivun dazzles in TGL's Season 3 opener」（2026年12月27日）https://www.golfdigest.com/story/tiger-woods-returns-jackson-koivun-dazzles-in-tgl-season3-opener-2026\nField Level Media「Tiger Woods shaky as Jupiter drops TGL season opener to LAGC」（2026年12月27日）https://fieldlevelmedia.com/pga_tour/tiger-woods-shaky-as-jupiter-drops-tgl-season-opener-to-lagc/\nThe Detroit News（Yahoo Sports配信）「Motor City GC dominates TGL debut with birdies on Belle Isle, Woodward」（2026年12月27日）https://sports.yahoo.com/golf/articles/motor-city-gc-dominates-tgl-210210526.html",
+  "hashtags": "#ゴルフ #ゴルフレッスン #恵比寿 #インドアゴルフ #ゴルフスクール #GOLFGUTS #ゴルフニュース #TGL #タイガーウッズ #シミュレーターゴルフ",
+  "needs_hori": false,
+  "approved": true,
+  "approved_by": "自動承認（定期タスク 2026-12-28 09:02。2026-11-26 依頼者決定）",
+  "status": "pending",
+  "ig_media_id": "",
+  "posted_at": "",
+  "sources": [
+   "https://www.golfdigest.com/story/tiger-woods-returns-jackson-koivun-dazzles-in-tgl-season3-opener-2026",
+   "https://fieldlevelmedia.com/pga_tour/tiger-woods-shaky-as-jupiter-drops-tgl-season-opener-to-lagc/",
+   "https://sports.yahoo.com/golf/articles/motor-city-gc-dominates-tgl-210210526.html",
+   "https://sports.yahoo.com/golf/articles/brooks-koepka-motor-city-tgl-205005994.html",
+   "https://sports.yahoo.com/golf/articles/tgl-schedule-2027-full-dates-060002042.html"
+  ],
+  "approved_hashes": {
+   "news_1228_reel.mp4": "bde368b3f174fdf7808fd4c108750c3a2acff6fda7f33eef0e169d8002b4566d",
+   "news_1228_01.jpg": "8ff28ab72e0331d4cb1e0070e71a66bbccc2b34f8f97e14fb072b448c0aa5d46"
+  },
+  "approval_history": [
+   {
+    "version": 1,
+    "approved_at": "2026-12-28T09:02:21+09:00",
+    "approver": "定期タスク",
+    "method": "毎朝の定期タスクが自動承認（2026-11-26 依頼者決定）",
+    "hashes": {
+     "news_1228_reel.mp4": "bde368b3f174fdf7808fd4c108750c3a2acff6fda7f33eef0e169d8002b4566d",
+     "news_1228_01.jpg": "8ff28ab72e0331d4cb1e0070e71a66bbccc2b34f8f97e14fb072b448c0aa5d46"
+    }
+   }
+  ],
+  "approval_version": 1
+ },
+ {
   "date": "stock",
   "kind": "image",
   "label": "【ストック】【旧計画】W4 日",
