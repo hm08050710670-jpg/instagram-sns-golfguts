@@ -2826,6 +2826,76 @@
   "approval_version": 1
  },
  {
+  "date": "2026-12-31",
+  "kind": "reel",
+  "label": "ご挨拶｜今年も大変お世話になりました（年末・リール）",
+  "images": [
+   "greeting_1231.mp4",
+   "greeting_1231_cover.jpg"
+  ],
+  "caption": "2026年も、GOLF GUTSにお越しいただき、ありがとうございました。\n\n今年はInstagramでの毎日の投稿も始まり、レッスンの場だけでなく、こうした形でも皆さまとつながることができました。ご覧いただき、ありがとうございます。\n\n年始の営業は、1月5日（月）10:00からです。\n新年のレッスンや初回スイングdockのご予約は、プロフィールのリンクから受け付けています。予約画面で「会員登録せずに予約」をお選びください。\n\n来年も、皆さまのゴルフが一歩ずつ良くなるよう、スタッフ一同お手伝いしていきます。\n\nどうぞ良いお年をお迎えください。",
+  "hashtags": "#ゴルフ #ゴルフレッスン #恵比寿 #インドアゴルフ #ゴルフスクール #GOLFGUTS #年末のご挨拶 #良いお年を #今年もありがとうございました",
+  "needs_hori": false,
+  "approved": true,
+  "approved_by": "依頼者指示（2026-12-30「31日は今年も大変お世話になりました、の挨拶を」）",
+  "status": "pending",
+  "ig_media_id": "",
+  "posted_at": "",
+  "fixed": true,
+  "approved_hashes": {
+   "greeting_1231.mp4": "79e4eff6e616eb158cfc9b2b45a10b9f2b878d0b30e4463e302fbf764659ba83",
+   "greeting_1231_cover.jpg": "26d07eca46d6d6d7ca9da6eb4d0a6849c3b0895ebabeedf7804f14e9951b5726"
+  },
+  "approval_history": [
+   {
+    "version": 1,
+    "approved_at": "2026-12-30T09:06:11+09:00",
+    "approver": "依頼者",
+    "method": "依頼者指示（2026-12-30「31日は今年も大変お世話になりました、の挨拶を」）",
+    "hashes": {
+     "greeting_1231.mp4": "79e4eff6e616eb158cfc9b2b45a10b9f2b878d0b30e4463e302fbf764659ba83",
+     "greeting_1231_cover.jpg": "26d07eca46d6d6d7ca9da6eb4d0a6849c3b0895ebabeedf7804f14e9951b5726"
+    }
+   }
+  ],
+  "approval_version": 1
+ },
+ {
+  "date": "2027-01-01",
+  "kind": "reel",
+  "label": "ご挨拶｜あけましておめでとうございます・営業は1月5日10:00から（新年・リール）",
+  "images": [
+   "greeting_0101.mp4",
+   "greeting_0101_cover.jpg"
+  ],
+  "caption": "新年あけましておめでとうございます。\n本年もGOLF GUTSをよろしくお願いいたします。\n\n年始の営業は、1月5日（月）10:00からです。\n\n「今年こそ100を切りたい」「スライスをなんとかしたい」。目標を立てる年始は、今のスイングを確認するのにも良いタイミングです。\n\nGOLF GUTSの初回スイングdock（目安60分・8,800円税込）では、スイング映像と弾道測定器（GCQuad）のデータで現状を確認し、今年の練習で取り組むことを一緒に整理します。\n\n初回スイングdockの詳細・ご予約はプロフィールのリンクから。予約画面で「会員登録せずに予約」をお選びください。\n\n2027年が、皆さまにとって良いゴルフの一年になりますように。",
+  "hashtags": "#ゴルフ #ゴルフレッスン #恵比寿 #インドアゴルフ #ゴルフスクール #GOLFGUTS #あけましておめでとうございます #謹賀新年 #ゴルフ初め",
+  "needs_hori": false,
+  "approved": true,
+  "approved_by": "依頼者指示（2026-12-30「1日は今年もよろしくお願いします、営業は1月5日10時から」）",
+  "status": "pending",
+  "ig_media_id": "",
+  "posted_at": "",
+  "fixed": true,
+  "approved_hashes": {
+   "greeting_0101.mp4": "d444acc5cbc9727494242a4dd503be21e5fc8e89ac2359deb42c1b09d6698d4b",
+   "greeting_0101_cover.jpg": "27b06dd047e7854ac2b1714bb2d1e4be5a5344ba03f32770873c9d236900af0a"
+  },
+  "approval_history": [
+   {
+    "version": 1,
+    "approved_at": "2026-12-30T09:06:25+09:00",
+    "approver": "依頼者",
+    "method": "依頼者指示（2026-12-30「1日は今年もよろしくお願いします、営業は1月5日10時から」）",
+    "hashes": {
+     "greeting_0101.mp4": "d444acc5cbc9727494242a4dd503be21e5fc8e89ac2359deb42c1b09d6698d4b",
+     "greeting_0101_cover.jpg": "27b06dd047e7854ac2b1714bb2d1e4be5a5344ba03f32770873c9d236900af0a"
+    }
+   }
+  ],
+  "approval_version": 1
+ },
+ {
   "date": "stock",
   "kind": "image",
   "label": "【ストック】【旧計画】W4 日",

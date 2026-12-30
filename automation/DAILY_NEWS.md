@@ -14,6 +14,12 @@ cd ~/instagram-sns-golfguts && git pull -q
 ```
 `CLAUDE.md` を読む（ルールの正）。
 
+**固定投稿の日はニュースを作らない**：`schedule.json` に当日（JST）の `fixed: true` のレコード（挨拶・営業案内など。`automation/build_fixed_reel.py`＋`fixed_specs.json` で登録）があれば、検索も draft もせず「本日は固定投稿の日（<ラベル>）のためニュースなし」と通知して終了する。`news_job.py` の draft／approve もこの日は中止する。確認コマンド：
+```
+python3 -c "import json,datetime as dt;d=dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).strftime('%Y-%m-%d');print([r['label'] for r in json.load(open('automation/schedule.json')) if r['date']==d and r.get('fixed') and r['status']!='posted'])"
+```
+2026-12-30 依頼者指示：**12/31 は年末のご挨拶、1/1 は新年のご挨拶＋「営業は1月5日（月）10:00から」のリール（登録・承認済み）。1/2 以降は通常どおりニュース。**
+
 ## 1. ネタ探し（検索は必ず行う）
 - 検索：「ゴルフ ニュース 昨日/今日」「JGTO」「JLPGA」「PGAツアー 結果」「ゴルフ 新製品 発表」「ゴルフ ルール 改正」など。日本語メディア優先（ALBA、ゴルフダイジェスト、JGA、JGTO、JLPGA 公式）
 - 選ぶ基準：①事実が2つ以上の情報源で一致 ②日付が直近7日以内 ③アマチュアゴルファーにも関係づけられる ④選手の発言引用に頼らない

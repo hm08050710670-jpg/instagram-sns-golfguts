@@ -29,9 +29,19 @@ CAND = os.path.join(ROOT, "automation", "news_candidate.json")
 def load(): return json.load(open(SCHED, encoding="utf-8"))
 def save(S): json.dump(S, open(SCHED, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
+def fixed_block(d):
+    """その日に固定投稿（fixed: true。挨拶・営業案内など、build_fixed_reel.py で登録）があればそのレコードを返す。
+    固定投稿の日はニュースを作らない（2026-12-30 依頼者指示：12/31 年末挨拶・1/1 新年挨拶。1/2 以降は通常どおりニュース）"""
+    for r in load():
+        if r["date"] == d and r.get("fixed") and r["status"] != "posted" and r.get("slot", "noon") == "noon":
+            return r
+    return None
+
 def draft(path):
     c = json.load(open(path, encoding="utf-8"))
     d = c["date"]; tag = "news_" + d.replace("-", "")[4:]
+    fx = fixed_block(d)
+    if fx: raise SystemExit(f"中止: {d} は固定投稿の日（{fx['label']}）。ニュースは作らない（依頼者指示）")
     # 同じ日付のファイル名が、既に承認済み（指紋記録あり）の投稿に使われていたら別名にする。
     # 上書きすると承認済み投稿の指紋照合（integrity）が失敗し、昼の投稿が止まる（2026-10-23 確認：10/23 は事前承認済みのニュースが同名だった）
     used = {f for r in load() for f in r.get("images", [])}
@@ -72,6 +82,8 @@ def approve(auto=False):
     c = json.load(open(CAND, encoding="utf-8")); S = load()
     recs = [c["carousel"], c["reel"]] if "carousel" in c else [c]
     d = recs[0]["date"]
+    fx = fixed_block(d)
+    if fx: raise SystemExit(f"中止: {d} は固定投稿の日（{fx['label']}）。ニュースで上書きしない（依頼者指示）。候補は discard で破棄")
     for r in S:
         # 当日の昼枠の既存投稿はすべて当日から外す（全投稿がリール化された 2026-10-20 以降、kind による除外は行わない。
         # 除外すると下の絞り込みで承認済みの当日分が消えてしまう）
