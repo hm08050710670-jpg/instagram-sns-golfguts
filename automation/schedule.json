@@ -2843,18 +2843,18 @@
   "posted_at": "",
   "fixed": true,
   "approved_hashes": {
-   "greeting_1231.mp4": "621127581d2c78ff4ab9353eeafcb84ca40794f5dc1af2b85c33c041c254ab77",
-   "greeting_1231_cover.jpg": "b8aad725fa303e31f6384c2b668188bfaf248340dab7b0154857305b20f7c4bb"
+   "greeting_1231.mp4": "ec60cbbe170e2fd3177546d183e41103af1f40e16d1d4088f34a863deadd09bf",
+   "greeting_1231_cover.jpg": "a3784bac54ab3cf6a23476e6bbbb8875d7982ef69c70d4cbccd7e4d204e0ec0a"
   },
   "approval_history": [
    {
     "version": 1,
-    "approved_at": "2026-12-30T09:12:48+09:00",
+    "approved_at": "2026-12-30T09:17:03+09:00",
     "approver": "依頼者",
     "method": "依頼者指示（2026-12-30「31日は今年も大変お世話になりました、の挨拶を」）",
     "hashes": {
-     "greeting_1231.mp4": "621127581d2c78ff4ab9353eeafcb84ca40794f5dc1af2b85c33c041c254ab77",
-     "greeting_1231_cover.jpg": "b8aad725fa303e31f6384c2b668188bfaf248340dab7b0154857305b20f7c4bb"
+     "greeting_1231.mp4": "ec60cbbe170e2fd3177546d183e41103af1f40e16d1d4088f34a863deadd09bf",
+     "greeting_1231_cover.jpg": "a3784bac54ab3cf6a23476e6bbbb8875d7982ef69c70d4cbccd7e4d204e0ec0a"
     }
    }
   ],
@@ -2878,18 +2878,18 @@
   "posted_at": "",
   "fixed": true,
   "approved_hashes": {
-   "greeting_0101.mp4": "5294138f511458bf6bec9a6b4ff25b060f2cb443a881b0a85bcb3a1461f62fe6",
-   "greeting_0101_cover.jpg": "557b33f0c69010c203b4369fc81c717bfeb6ab74747b2ac00f8275439c55222e"
+   "greeting_0101.mp4": "564b83f64954019ff293876501c313e03b700056601d115ea4cc9c485fcc4efd",
+   "greeting_0101_cover.jpg": "651caefc5dae14d319921cc876fbd5665870d66eb561e2adb9196cc213618cba"
   },
   "approval_history": [
    {
     "version": 1,
-    "approved_at": "2026-12-30T09:13:03+09:00",
+    "approved_at": "2026-12-30T09:17:13+09:00",
     "approver": "依頼者",
     "method": "依頼者指示（2026-12-30「1日は今年もよろしくお願いします、営業は1月5日10時から」）",
     "hashes": {
-     "greeting_0101.mp4": "5294138f511458bf6bec9a6b4ff25b060f2cb443a881b0a85bcb3a1461f62fe6",
-     "greeting_0101_cover.jpg": "557b33f0c69010c203b4369fc81c717bfeb6ab74747b2ac00f8275439c55222e"
+     "greeting_0101.mp4": "564b83f64954019ff293876501c313e03b700056601d115ea4cc9c485fcc4efd",
+     "greeting_0101_cover.jpg": "651caefc5dae14d319921cc876fbd5665870d66eb561e2adb9196cc213618cba"
     }
    }
   ],

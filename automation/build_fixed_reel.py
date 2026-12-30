@@ -17,8 +17,28 @@ IMG = os.path.join(ROOT, "images")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import integrity
 
+def build_greeting(spec):
+    """template: "greeting" → images/reel_greeting.py（中央ぞろえ・20秒・バナーなし。2026-12-30 依頼者指示「もっと動画で丁寧に」）"""
+    sid, d = spec["id"], spec["date"]
+    os.chdir(IMG)
+    g = dict(spec["greeting"], date=d)
+    json.dump(g, open("_fixed_greeting.json", "w", encoding="utf-8"), ensure_ascii=False)
+    subprocess.run([sys.executable, "reel_greeting.py", "_fixed_greeting.json", f"out/{sid}.mp4", f"out/{sid}_cover.png"], check=True)
+    os.remove("_fixed_greeting.json")
+    from PIL import Image
+    Image.open(f"out/{sid}_cover.png").convert("RGB").save(f"../docs/posts/{sid}_cover.jpg", quality=90)
+    shutil.copy(f"out/{sid}.mp4", f"../docs/posts/{sid}.mp4")
+
 def build(spec):
     sid, d = spec["id"], spec["date"]
+    if spec.get("template") == "greeting":
+        build_greeting(spec)
+        rec = {"date": d, "kind": "reel", "label": spec["title_label"], "images": [f"{sid}.mp4", f"{sid}_cover.jpg"],
+               "caption": spec["caption"], "hashtags": spec["hashtags"], "needs_hori": False, "approved": True,
+               "approved_by": spec.get("approved_by", "依頼者指示"), "status": "pending", "ig_media_id": "", "posted_at": "",
+               "fixed": True}
+        integrity.stamp_approval(rec, "依頼者", spec.get("approved_by", "依頼者指示"))
+        return rec
     os.chdir(IMG)
     card = dict(spec["card"], eyebrow=d.replace("-", "."))
     cover = dict(card, type="newscard", file=f"{sid}_cover.png", label=spec["label"])
