@@ -18,7 +18,7 @@ cd ~/instagram-sns-golfguts && git pull -q
 ```
 python3 -c "import json,datetime as dt;d=dt.datetime.now(dt.timezone(dt.timedelta(hours=9))).strftime('%Y-%m-%d');print([r['label'] for r in json.load(open('automation/schedule.json')) if r['date']==d and r.get('fixed') and r['status']!='posted'])"
 ```
-2026-12-30 依頼者指示：**12/31 は年末のご挨拶、1/1 は新年のご挨拶＋「営業は1月5日（月）10:00から」のリール（登録・承認済み。挨拶専用の `images/reel_greeting.py`＝中央ぞろえ・20秒・バナーなし）。1/2 以降は通常どおりニュース。**
+2026-12-30 依頼者指示：**12/31 は年末のご挨拶、1/1 は新年のご挨拶＋「営業は1月5日（火）10:00から」のリール（当初（月）と誤記 → 2026-12-31 に訂正・12/31 分は再投稿）（登録・承認済み。挨拶専用の `images/reel_greeting.py`＝中央ぞろえ・20秒・バナーなし）。1/2 以降は通常どおりニュース。**
 
 ## 1. ネタ探し（検索は必ず行う）
 - 検索：「ゴルフ ニュース 昨日/今日」「JGTO」「JLPGA」「PGAツアー 結果」「ゴルフ 新製品 発表」「ゴルフ ルール 改正」など。日本語メディア優先（ALBA、ゴルフダイジェスト、JGA、JGTO、JLPGA 公式）

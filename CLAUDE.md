@@ -1,6 +1,6 @@
 # CLAUDE.md — GOLF GUTS SNS集客AI社員 運用仕様
 
-最終更新：2026-12-30
+最終更新：2026-12-31
 対象：GOLF GUTS（ゴルフ ガッツ）のSNS企画・原稿・クリエイティブ・分析・LP制作
 根拠：運用指示①（SNS運用方針）、②（5役割の運用指示）、③（初回スイングドックLP制作依頼）、既存サイト golf-guts.co.jp の確認結果
 
@@ -351,7 +351,7 @@ LP訴求：「今のスイングを確認し、何から取り組むかを整理
 - `automation/publish.py`：graph.facebook.com 投稿スクリプト（Instagram＋Facebookページ同時投稿。--dry-run／--check あり）
 - `images/reel_news.py`：ニュースのリール版（9:16・15秒・文字アニメ）。BGMは写真リポジトリ `audio/*.mp3`（依頼者提供、2026-10-20 bgm_01）をローテーションで -14dB 合成。リールは `publish.py` の kind: reel で投稿可（2026-10-20 本番確認済み）
 - `automation/news_job.py`／`automation/DAILY_NEWS.md`：毎朝のニュース候補の登録・承認・破棄と、その手順書
-- `automation/build_fixed_reel.py`／`automation/fixed_specs.json`：日付指定の固定投稿リール（挨拶・営業案内）。`template: "greeting"` は `images/reel_greeting.py`（ご挨拶専用：ロゴ→主題＋本文→営業のご案内→結び、中央ぞろえの明朝・20秒・箇条書きと体験予約バナーなし。2026-12-30 依頼者指示「もっと動画で丁寧に」→ **同日「これでお願い」で承認済み。以後の挨拶・案内リールはこの型を基準にする**）。`fixed: true` の日は `news_job.py` がニュースの draft／approve を中止する。**2026-12-30 依頼者指示：12/31 年末のご挨拶、1/1 新年のご挨拶＋「営業は1月5日（月）10:00から」。1/2 以降はニュースに戻す**
+- `automation/build_fixed_reel.py`／`automation/fixed_specs.json`：日付指定の固定投稿リール（挨拶・営業案内）。`template: "greeting"` は `images/reel_greeting.py`（ご挨拶専用：ロゴ→主題＋本文→営業のご案内→結び、中央ぞろえの明朝・20秒・箇条書きと体験予約バナーなし。2026-12-30 依頼者指示「もっと動画で丁寧に」→ **同日「これでお願い」で承認済み。以後の挨拶・案内リールはこの型を基準にする**）。`fixed: true` の日は `news_job.py` がニュースの draft／approve を中止する。**2026-12-30 依頼者指示：12/31 年末のご挨拶、1/1 新年のご挨拶＋「営業は1月5日（火）10:00から」。1/2 以降はニュースに戻す**。**2026-12-31：曜日を（月）と誤記して12:00に投稿 → 依頼者指摘「日にち間違えてる」。2027-01-05 は火曜。依頼者がアーカイブ、訂正版 greeting_1231b を再投稿。1/1 分も再生成。誤記の元レコードは `slot: "superseded"` で履歴として残す。**教訓：日付に曜日を添えるときは必ず `date` で計算して確認する（依頼者の口頭表記をそのまま使わない）**
 - `automation/health.py`：週次ヘルスチェック（`.github/workflows/instagram-health.yml`）
 - `automation/SETUP.md`：Metaアプリ・ページトークン・Secrets（IG_USER_ID／IG_ACCESS_TOKEN／FB_PAGE_ID）の手順
 - `.github/workflows/instagram-daily.yml`：本命は Claude 定期タスク（11:45 JST）の workflow_dispatch（mode=live, slot=noon, date=今日）。予備の cron は 02:41／03:23／04:13 UTC（11:41／12:23／13:13 JST）。枠は起動元の cron で判定し、定期起動が投稿ウィンドウ（昼 11:30〜13:30 JST）を外れたら投稿せず未投稿なら Issue。未投稿なら投稿（投稿済みなら何もしない。concurrency で直列化、checkout は ref: main）。POST_MODE 変数が live のとき本番投稿。未承認・失敗時は Issue を自動作成
