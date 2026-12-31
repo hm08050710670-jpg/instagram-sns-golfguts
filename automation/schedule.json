@@ -2838,9 +2838,9 @@
   "needs_hori": false,
   "approved": true,
   "approved_by": "依頼者指示（2026-12-30「31日は今年も大変お世話になりました、の挨拶を」）",
-  "status": "pending",
-  "ig_media_id": "",
-  "posted_at": "",
+  "status": "posted",
+  "ig_media_id": "17903315757614941",
+  "posted_at": "2026-12-31T11:48:02+09:00",
   "fixed": true,
   "approved_hashes": {
    "greeting_1231.mp4": "ec60cbbe170e2fd3177546d183e41103af1f40e16d1d4088f34a863deadd09bf",
