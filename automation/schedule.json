@@ -2911,9 +2911,9 @@
   "needs_hori": false,
   "approved": true,
   "approved_by": "依頼者指示（2026-12-30「1日は今年もよろしくお願いします、営業は1月5日10時から」）／2026-12-31 曜日を（火）に訂正（依頼者確認「1月5日（火）」）",
-  "status": "pending",
-  "ig_media_id": "",
-  "posted_at": "",
+  "status": "posted",
+  "ig_media_id": "17901907284415614",
+  "posted_at": "2027-01-01T11:47:01+09:00",
   "fixed": true,
   "approved_hashes": {
    "greeting_0101.mp4": "bb87a78ebe5694f192e9111d2e107e956330b3284f2c0dcd7f3b67950a84d7c5",
